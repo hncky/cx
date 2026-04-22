@@ -144,7 +144,8 @@
         localStorage.removeItem('splashPledgeSigned_v1');
         localStorage.removeItem('splashPledgeSigned');
 
-        if (localStorage.getItem(PLEDGE_KEY) === 'true') {
+        // if (localStorage.getItem(PLEDGE_KEY) === 'true') {
+        if (true) {
             splash.style.display = 'none';
             return;
         }
